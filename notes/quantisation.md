@@ -4,3 +4,5 @@
 Quantisation damage is not uniform: it shows up first on rare tokens and long
 numeric strings. Group-wise scales with a group size of 64 are the point where I
 stop being able to measure the difference on my tasks.
+
+- clarify the notes/quantisation notes
