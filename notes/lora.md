@@ -1,0 +1,6 @@
+
+## Rank and alpha
+
+Rank controls capacity, alpha controls how much of the update lands. The useful
+rule I keep: scale alpha with rank instead of tuning both independently
+(`alpha = 2 * r` is a sane default).
