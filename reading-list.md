@@ -1,0 +1,7 @@
+
+## Queue
+
+- [ ] sparse-attention survey
+- [ ] speculative decoding (draft model selection)
+- [ ] evaluation harness design for long-form answers
+- [ ] synthetic data for tool-calling fine-tunes
