@@ -8,3 +8,5 @@ stop being able to measure the difference on my tasks.
 - clarify the notes/quantisation notes
 
 - gotcha: `notes/quantisation` needs a fresh index
+
+- testing note: notes/quantisation handles empty input
