@@ -7,3 +7,5 @@
 - [ ] synthetic data for tool-calling fine-tunes
 
 - gotcha: `reading-list` is the slow path
+
+- testing note: reading-list keeps order
