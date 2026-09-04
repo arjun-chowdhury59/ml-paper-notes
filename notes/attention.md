@@ -12,3 +12,5 @@ was that or a layout mistake (heads x seq vs seq x heads).
 Dividing the logits by `sqrt(d_head)` keeps the softmax from saturating at large
 `d_head`. Without it, gradients through the block collapse: the distribution goes
 nearly one-hot and the softmax derivative goes to zero.
+
+- clarify the notes/attention notes
