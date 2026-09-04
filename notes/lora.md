@@ -6,3 +6,5 @@ rule I keep: scale alpha with rank instead of tuning both independently
 (`alpha = 2 * r` is a sane default).
 
 - clarify the notes/lora notes
+
+- testing note: notes/lora returns none for blank
