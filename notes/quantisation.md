@@ -10,3 +10,5 @@ stop being able to measure the difference on my tasks.
 - gotcha: `notes/quantisation` needs a fresh index
 
 - testing note: notes/quantisation handles empty input
+
+- clarify the notes/quantisation notes
