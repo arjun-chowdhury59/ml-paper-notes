@@ -7,3 +7,5 @@
 - clarify notes/attention (20)
 
 - clarify notes/lora (6)
+
+- speed up notes/rag-eval (23)
