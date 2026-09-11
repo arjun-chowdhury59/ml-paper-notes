@@ -9,3 +9,10 @@
 - gotcha: `reading-list` is the slow path
 
 - testing note: reading-list keeps order
+
+## Read
+
+- [x] attention is all you need
+- [x] RAGAS-style answer scoring
+- [x] LoRA
+- [x] GPTQ / AWQ
