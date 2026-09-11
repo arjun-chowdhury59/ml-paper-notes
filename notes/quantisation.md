@@ -12,3 +12,5 @@ stop being able to measure the difference on my tasks.
 - testing note: notes/quantisation handles empty input
 
 - clarify the notes/quantisation notes
+
+- clarify the notes/quantisation notes
