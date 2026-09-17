@@ -9,3 +9,5 @@
 - clarify notes/lora (6)
 
 - speed up notes/rag-eval (23)
+
+- speed up notes/rag-eval (7)
