@@ -16,3 +16,5 @@
 - [x] RAGAS-style answer scoring
 - [x] LoRA
 - [x] GPTQ / AWQ
+
+- trim the reading-list notes
