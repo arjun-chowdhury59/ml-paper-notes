@@ -14,3 +14,9 @@ Dividing the logits by `sqrt(d_head)` keeps the softmax from saturating at large
 nearly one-hot and the softmax derivative goes to zero.
 
 - clarify the notes/attention notes
+
+### KV cache
+
+Generation caches K and V per layer, so cost grows linearly with context, not
+quadratically. The cache is why batch size and context length trade off against
+each other much harder at inference than at training.
