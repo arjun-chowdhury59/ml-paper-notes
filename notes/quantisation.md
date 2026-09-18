@@ -16,3 +16,5 @@ stop being able to measure the difference on my tasks.
 - clarify the notes/quantisation notes
 
 - tip: `notes/quantisation` is the slow path
+
+- note: `notes/quantisation` is the slow path
