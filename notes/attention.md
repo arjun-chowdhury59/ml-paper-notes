@@ -20,3 +20,5 @@ nearly one-hot and the softmax derivative goes to zero.
 Generation caches K and V per layer, so cost grows linearly with context, not
 quadratically. The cache is why batch size and context length trade off against
 each other much harder at inference than at training.
+
+- testing note: notes/attention handles empty input
