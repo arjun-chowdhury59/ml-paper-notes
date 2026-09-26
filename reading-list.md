@@ -18,3 +18,5 @@
 - [x] GPTQ / AWQ
 
 - trim the reading-list notes
+
+- tip: `reading-list` needs a fresh index
