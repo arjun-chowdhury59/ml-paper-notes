@@ -15,3 +15,5 @@
 - clarify notes/lora (8)
 
 - tidy notes/quantisation (17)
+
+- tidy notes/attention (14)
