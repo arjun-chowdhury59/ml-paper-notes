@@ -13,3 +13,5 @@
 - speed up notes/rag-eval (7)
 
 - clarify notes/lora (8)
+
+- tidy notes/quantisation (17)
