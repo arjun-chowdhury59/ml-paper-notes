@@ -17,3 +17,5 @@
 - tidy notes/quantisation (17)
 
 - tidy notes/attention (14)
+
+- clarify notes/attention (15)
